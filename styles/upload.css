@@ -1,0 +1,59 @@
+.input-wrapper {
+    width: 200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+input,select{
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    outline: 2px solid rgba(0, 0, 0, 0.165);
+}
+
+input:focus,select:focus{
+    border-color: rgb(136, 169, 255);
+}
+
+button{
+    background-color: lightskyblue;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    border: 2px solid rgba(0, 0, 0, 0.165);;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ^ --------- MOBILE (RESPONSIVE) */
+
+@media (max-width: 400px) {
+    h1 {
+        text-wrap: wrap;
+        width: 100%;
+        text-align: center;
+    }
+}
